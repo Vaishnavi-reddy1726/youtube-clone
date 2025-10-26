@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Upload Video - YouTube Clone</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
     <header class="header">
@@ -12,36 +12,56 @@
             <button class="menu-btn" onclick="window.location.href='index.html'">☰</button>
             <h1 class="logo" onclick="window.location.href='index.html'">📺 YouTube Clone</h1>
         </div>
-        
         <div class="header-right">
             <button onclick="window.location.href='index.html'" class="btn btn--secondary">Cancel</button>
         </div>
     </header>
 
-    <div class="upload-container">
-        <div class="upload-box">
+    <main class="upload-container">
+        <section class="upload-box">
             <h2>Upload Video</h2>
-            
             <form id="upload-form" class="upload-form">
                 <div class="form-group">
                     <label for="video-title">Video Title *</label>
-                    <input type="text" id="video-title" class="form-control" placeholder="Enter video title" required>
+                    <input
+                        type="text"
+                        id="video-title"
+                        class="form-control"
+                        placeholder="Enter video title"
+                        required
+                    />
                 </div>
 
                 <div class="form-group">
                     <label for="video-description">Description</label>
-                    <textarea id="video-description" class="form-control" rows="5" placeholder="Tell viewers about your video"></textarea>
+                    <textarea
+                        id="video-description"
+                        class="form-control"
+                        rows="5"
+                        placeholder="Tell viewers about your video"
+                    ></textarea>
                 </div>
 
                 <div class="form-group">
                     <label for="video-url">Video URL *</label>
-                    <input type="url" id="video-url" class="form-control" placeholder="https://example.com/video.mp4 or YouTube URL" required>
+                    <input
+                        type="url"
+                        id="video-url"
+                        class="form-control"
+                        placeholder="https://example.com/video.mp4 or YouTube URL"
+                        required
+                    />
                     <small>Enter a video URL or YouTube link</small>
                 </div>
 
                 <div class="form-group">
                     <label for="thumbnail-url">Thumbnail URL</label>
-                    <input type="url" id="thumbnail-url" class="form-control" placeholder="https://example.com/thumbnail.jpg">
+                    <input
+                        type="url"
+                        id="thumbnail-url"
+                        class="form-control"
+                        placeholder="https://example.com/thumbnail.jpg"
+                    />
                     <small>Optional: Enter a thumbnail image URL</small>
                 </div>
 
@@ -52,10 +72,9 @@
 
                 <p id="upload-message" class="upload-message"></p>
             </form>
-        </div>
-    </div>
+        </section>
+    </main>
 
-    <script src="js/api.js"></script>
-    <script src="js/upload.js"></script>
+    <script type="module" src="js/upload.js"></script>
 </body>
 </html>
